@@ -50,9 +50,9 @@
     findutils
 
     # ocaml
-    ocamlPackages.ocaml
-    ocamlPackages.dune_3
-    ocamlPackages.findlib
+    pkgsUnstable.ocamlPackages.ocaml
+    pkgsUnstable.ocamlPackages.dune_3
+    pkgsUnstable.ocamlPackages.findlib
 
     # kotlin
     pkgsUnstable.kotlin
