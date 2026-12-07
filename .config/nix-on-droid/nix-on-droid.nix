@@ -54,6 +54,9 @@
     pkgsUnstable.ocamlPackages.dune_3
     pkgsUnstable.ocamlPackages.findlib
 
+    # ecl
+    pkgsUnstable.ecl
+
     # kotlin
     pkgsUnstable.kotlin
     pkgsUnstable.gradle
