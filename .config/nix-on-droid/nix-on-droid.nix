@@ -61,6 +61,9 @@
     pkgsUnstable.kotlin
     pkgsUnstable.gradle
 
+    # java
+    pkgsUnstable.openjdk
+
     pkgsUnstable.nim
     pkgsUnstable.nimble
 
